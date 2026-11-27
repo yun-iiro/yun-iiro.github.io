@@ -860,18 +860,6 @@ h1, h2, h3 {
   transition: background-color 0.25s;
 }
 
-/* 外部サイトを新しいタブで開くボタンの矢印 */
-.button__external {
-  display: inline-block;
-  margin-left: 0.4em;
-  font-family: var(--font-en);
-  transition: transform 0.25s;
-}
-
-.button:hover .button__external {
-  transform: translate(2px, -2px);
-}
-
 /* スマホ幅でだけ改行する（767px 以下で有効） */
 .sp-only {
   display: none;
