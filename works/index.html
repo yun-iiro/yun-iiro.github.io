@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>制作実績 | iiro</title>
+  <meta name="description" content="iiroがこれまでに手がけたWebサイトの制作実績です。デザインからコーディング、WordPress構築、公開後の運用まで担当しています。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Oswald:wght@500&family=Outfit:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <!-- ヘッダー（下層ページはロゴあり） -->
+  <header class="header header--sub">
+    <a class="header__logo logo" href="../index.html" aria-label="iiro トップへ"><span class="logo__i">i</span><span class="logo__iro">iro</span></a>
+    <button class="header__toggle" type="button" aria-controls="global-nav" aria-expanded="false" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="header__nav" id="global-nav" aria-label="メインメニュー">
+      <ul>
+        <li><a href="../index.html#about">concept</a></li>
+        <li><a href="index.html" aria-current="page">works</a></li>
+        <li><a href="../index.html#service">service</a></li>
+        <li><a href="../index.html#profile">profile</a></li>
+        <li><a href="../index.html#contact">contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="bg-cream">
+
+    <div class="container page-head">
+      <nav class="breadcrumb" aria-label="パンくずリスト">
+        <ol>
+          <li><a href="../index.html">トップ</a></li>
+          <li aria-current="page">制作実績</li>
+        </ol>
+      </nav>
+
+      <div class="page-head__title" data-reveal>
+        <p class="label"><span class="mask"><span>Works</span></span></p>
+        <h1 class="section-title"><span class="mask"><span>制作実績</span></span></h1>
+      </div>
+      <p class="page-head__lead">これまでに手がけたWebサイトです。気になる作品から、課題・取り組み・結果をご覧いただけます。</p>
+    </div>
+
+    <section class="works-page" aria-label="制作実績の一覧">
+      <div class="container">
+        <!-- 作品が増えたら li を追加。並びは新しい順 -->
+        <ul class="works__list">
+          <li class="work-card">
+            <a href="kondo-lab.html">
+              <div class="work-card__thumb">
+                <img src="../img/kondo-lab-fv.webp" alt="信州大学フィールドデータサイエンス研究室サイトのトップページ" width="1440" height="1080" loading="lazy" decoding="async">
+              </div>
+              <p class="work-card__cat">#大学 #教育 #ホームページ</p>
+              <h2 class="work-card__title">信州大学フィールドデータサイエンス研究室</h2>
+              <p class="work-card__role">企画・デザイン・コーディング・WordPress構築</p>
+            </a>
+          </li>
+          <li class="work-card">
+            <a href="sado-flyer.html">
+              <div class="work-card__thumb">
+                <img src="../img/茶道教室チラシ.webp" alt="茶道教室チラシ" width="1440" height="1080" loading="lazy" decoding="async">
+              </div>
+              <p class="work-card__cat">#教室 #チラシ</p>
+              <h2 class="work-card__title">茶道教室 生徒募集チラシ</h2>
+              <p class="work-card__role">企画・デザイン</p>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- お問い合わせ -->
+  <section class="contact" id="contact">
+    <div class="contact__box">
+      <span class="contact__shape contact__shape--olive" aria-hidden="true"></span>
+      <span class="contact__shape contact__shape--caramel" aria-hidden="true"></span>
+      <div data-reveal>
+        <p class="label label--center"><span class="mask"><span>Contact</span></span></p>
+        <h2 class="contact__title"><span class="mask"><span>あなたの「いい色」、聞かせてください。</span></span></h2>
+      </div>
+      <p class="contact__text">制作のご依頼も、制作会社さまからのパートナーのご相談も、まずはメールでお気軽にどうぞ。</p>
+      <!-- TODO: 公開用のメールアドレスに差し替え -->
+      <a class="button" href="mailto:hello@example.com">メールで相談する</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <a class="footer__logo logo" href="../index.html" aria-label="iiro トップへ"><span class="logo__i">i</span><span class="logo__iro">iro</span></a>
+      <ul class="footer__links">
+        <li><a href="#">GitHub</a></li>
+        <li><small>&copy; iiro</small></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="../main.js"></script>
+</body>
+</html>

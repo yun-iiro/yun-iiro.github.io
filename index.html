@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>iiro | Webデザイン・フロントエンド開発</title>
+  <meta name="description" content="iiroは、お客さまの「いい色」を引き出し、かたちにするWebデザイン・フロントエンド開発のフリーランスです。デザインから公開・運用までワンストップで対応します。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Oswald:wght@500&family=Outfit:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <!-- ヘッダー（トップページはロゴなし・メニューのみ） -->
+  <header class="header">
+    <button class="header__toggle" type="button" aria-controls="global-nav" aria-expanded="false" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="header__nav" id="global-nav" aria-label="メインメニュー">
+      <ul>
+        <li><a href="#about">concept</a></li>
+        <li><a href="#works">works</a></li>
+        <li><a href="#service">service</a></li>
+        <li><a href="#profile">profile</a></li>
+        <li><a href="#contact">contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ファーストビュー -->
+    <div class="intro">
+    <div class="intro__stage">
+    <section class="fv">
+      <div class="fv__inner">
+      <h1 class="fv__logo">
+        <svg class="fv__logo-svg" viewBox="0 0 240 92" role="img" aria-label="iiro">
+          <text x="120" y="80" text-anchor="middle"><tspan class="fv__logo-i">i</tspan><tspan class="fv__logo-iro">iro</tspan></text>
+        </svg>
+      </h1>
+      <p class="fv__title">Webデザイン・フロントエンド開発</p>
+      <p class="fv__title-en">Web design &amp; Front-end development</p>
+      </div>
+      <!-- スクロールで広がり、About iiro の背景につながる丸 -->
+      <span class="fv__circle" aria-hidden="true"></span>
+    </section>
+
+    <!-- About iiro -->
+    <section class="about" id="about">
+      <canvas class="about__bg" aria-hidden="true"></canvas>
+      <div class="container container--narrow">
+        <p class="label label--center"><span class="mask"><span>Concept</span></span></p>
+        <h2 class="about__lead">
+          <span class="mask"><span>あなたの「いい色」を</span></span>
+          <span class="mask"><span>引き出し、かたちにします</span></span>
+        </h2>
+        <p class="about__text"><span class="mask"><span>まずはお話をじっくりお聞きし、お客様の「色」(魅力や強み) を引き出します。汲み取った想いをデザインへ落とし込み、その意図を損なわないよう丁寧に実装していきます。完成したサイトを思わず誰かに見せたくなる、そんな愛着の持てるものづくりを目指しています。</span></span></p>
+      </div>
+    </section>
+    </div>
+    <!-- 丸が広がり About が浮かび上がるあいだ、画面を留めておくためのスクロール量 -->
+    <div class="intro__spacer" aria-hidden="true"></div>
+    </div>
+
+    <div class="bg-cream">
+
+      <!-- 制作実績 -->
+      <section class="works" id="works">
+        <div class="container">
+          <div class="section-head section-head--row">
+            <div data-reveal>
+              <p class="label"><span class="mask"><span>Works</span></span></p>
+              <h2 class="section-title"><span class="mask"><span>制作実績</span></span></h2>
+            </div>
+            <a class="more-link" href="works/index.html">すべて見る <span aria-hidden="true">→</span></a>
+          </div>
+
+          <ul class="works__list">
+            <li class="work-card">
+              <a href="works/kondo-lab.html">
+                <div class="work-card__thumb">
+                  <img src="img/kondo-lab-fv.webp" alt="信州大学フィールドデータサイエンス研究室サイトのトップページ" width="1440" height="1080" loading="lazy" decoding="async">
+                </div>
+                <p class="work-card__cat">#大学 #教育 #ホームページ</p>
+                <h3 class="work-card__title">信州大学フィールドデータサイエンス研究室</h3>
+                <p class="work-card__role">企画・デザイン・コーディング・Wordpress構築</p>
+              </a>
+            </li>
+            <li class="work-card">
+              <a href="works/sado-flyer.html">
+                <div class="work-card__thumb">
+                  <img src="img/茶道教室チラシ.webp" alt="茶道教室チラシ" width="1440" height="1080" loading="lazy" decoding="async">
+                </div>
+                <p class="work-card__cat">#教室 #チラシ</p>
+                <h3 class="work-card__title">茶道教室 生徒募集チラシ</h3>
+                <p class="work-card__role">企画・デザイン</p>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- サービス -->
+      <section class="service" id="service">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <p class="label"><span class="mask"><span>Service</span></span></p>
+            <h2 class="section-title"><span class="mask"><span>できること</span></span></h2>
+            <p class="section-lead">窓口はずっとひとり。デザインから公開後の運用まで、同じ人が責任を持って担当します。</p>
+          </div>
+
+          <ul class="service__list">
+            <li class="service-card">
+              <p class="service-card__num">01</p>
+              <h3 class="service-card__title">Webサイトデザイン</h3>
+              <p class="service-card__text">お店や教室の「いい色」が伝わる見た目と構成を考えます。予約やお問い合わせまで迷わずたどり着けるよう、お客さまが来てくれる導線も一緒に設計します。</p>
+              <ul class="tags">
+                <li>ホームページ</li>
+                <li>LP</li>
+                <li>リニューアル</li>
+              </ul>
+            </li>
+            <li class="service-card">
+              <p class="service-card__num">02</p>
+              <h3 class="service-card__title">コーディング・WordPress構築</h3>
+              <p class="service-card__text">デザインデータをもとにWebサイトを組み立てます。お知らせなどを自分で更新できる仕組みもつくれます。</p>
+              <ul class="tags">
+                <li>HTML / CSS</li>
+                <li>JavaScript</li>
+                <li>WordPress</li>
+                <li>レスポンシブ対応</li>
+              </ul>
+            </li>
+            <li class="service-card">
+              <p class="service-card__num">03</p>
+              <h3 class="service-card__title">印刷物デザイン</h3>
+              <p class="service-card__text">名刺やショップカード、チラシなど、Webサイトと雰囲気をそろえた印刷物もおまかせいただけます。</p>
+              <ul class="tags">
+                <li>名刺</li>
+                <li>ショップカード</li>
+                <li>チラシ</li>
+              </ul>
+            </li>
+          </ul>
+
+          <!-- 制作会社・ディレクター向け -->
+          <div class="partner">
+            <p class="partner__label">// for directors &amp; dev teams</p>
+            <h3 class="partner__title">制作会社・ディレクターの方へ</h3>
+            <p class="partner__text">デザイナーの視点を持ったエンジニアとして、カンプの「なぜこうなっているか」を汲み取りながら実装します。業務委託・パートナーのご相談もどうぞ。</p>
+            <ul class="partner__list">
+              <li><span>01 / fidelity</span>カンプの高い再現度</li>
+              <li><span>02 / responsive</span>丁寧なレスポンシブ</li>
+              <li><span>03 / maintainable</span>保守しやすいコード</li>
+              <li><span>04 / communication</span>スムーズなやりとり</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- プロフィール -->
+    <section class="profile" id="profile">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="label"><span class="mask"><span>Profile</span></span></p>
+          <h2 class="section-title"><span class="mask"><span>私について</span></span></h2>
+        </div>
+
+        <div class="profile__body">
+          <div class="profile__intro">
+            <div class="profile__person">
+              <div class="profile__photo">
+                <img src="img/profile.webp" alt="" width="546" height="546" loading="lazy" decoding="async">
+              </div>
+              <div>
+                <p class="profile__name"><span>アオキ　ユナ</span></p>
+                <p class="profile__role">Webデザイナー <br> フロントエンドエンジニア</p>  
+              </div>
+            </div>
+            <p class="profile__text">食品メーカーの営業職を経て、Webデザイナー・フロントエンドエンジニアに。「伝わる資料づくり」が得意だった経験を活かし、相手に届くWebサイトをデザインから実装まで一貫してつくっています。</p>
+            <ul class="profile__links">
+              <li><a href="#">GitHub</a></li>
+            </ul>
+          </div>
+
+          <div class="profile__skills">
+          <div class="skill">
+            <p class="skill__label">Design</p>
+            <p class="skill__text">UIデザイン、Webデザイン、ワイヤーフレーム設計</p>
+            <p class="skill__tools">［Figma / Photoshop］</p>
+          </div>
+
+          <div class="skill">
+            <p class="skill__label">Code</p>
+            <p class="skill__text">コーディング、アニメーション実装、レスポンシブ対応</p>
+            <p class="skill__tools">［HTML / CSS / JavaScript / WordPress構築］</p>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- お問い合わせ -->
+    <section class="contact" id="contact">
+      <div class="contact__box">
+        <span class="contact__shape contact__shape--olive" aria-hidden="true"></span>
+        <span class="contact__shape contact__shape--caramel" aria-hidden="true"></span>
+        <div data-reveal>
+          <p class="label label--center"><span class="mask"><span>Contact</span></span></p>
+          <h2 class="contact__title"><span class="mask"><span>あなたの「いい色」、聞かせてください。</span></span></h2>
+        </div>
+        <p class="contact__text">制作のご依頼も、制作会社さまからのパートナーのご相談も、まずはメールでお気軽にどうぞ。</p>
+        <!-- TODO: 公開用のメールアドレスに差し替え -->
+        <a class="button" href="mailto:hello@example.com">メールで相談する</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <a class="footer__logo logo" href="#" aria-label="iiro トップへ"><span class="logo__i">i</span><span class="logo__iro">iro</span></a>
+      <ul class="footer__links">
+        <li><a href="#">GitHub</a></li>
+        <li><small>&copy; iiro</small></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
